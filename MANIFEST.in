@@ -1,0 +1,3 @@
+include README.md
+include src/regular_expression_mcp/resources/regex_zh.md
+recursive-exclude tests *
